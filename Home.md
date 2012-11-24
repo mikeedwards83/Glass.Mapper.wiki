@@ -15,4 +15,4 @@ Please contact us with any questions.
 
 ## Contents
 
-* [Solution Structure](Solution-Structure)
+* [Solution Structure](wiki/Solution-Structure)
