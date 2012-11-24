@@ -12,3 +12,7 @@ The projects core team are:
 * Tom Dudfield
 
 Please contact us with any questions.
+
+## Contents
+
+[Solution Setup](Solution Setup)
