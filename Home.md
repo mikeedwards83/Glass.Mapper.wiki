@@ -15,4 +15,4 @@ Please contact us with any questions.
 
 ## Contents
 
-[Solution Setup](Solution Setup)
+* [Solution Structure](Solution-Structure)
