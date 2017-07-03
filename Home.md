@@ -8,8 +8,7 @@ A key feature of the implementation is the introduction of pipelines for most of
 The projects core team are:
 
 * Michael Edwards
-* Aaron Job
-* Tom Dudfield
+* Nathaneal Mann
 
 Please contact us with any questions.
 
