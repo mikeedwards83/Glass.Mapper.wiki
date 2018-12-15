@@ -2,4 +2,4 @@ Glass.Mapper.Sc installation is straight forward and performed using nuget packa
 
 ## Using Packages.config
 
-## Using PacakgeReferences
+## Using PackageReferences
