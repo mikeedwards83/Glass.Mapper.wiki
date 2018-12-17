@@ -7,11 +7,12 @@ Installation can be performed via the Nuget package manager by searching for Gla
 Glass.Mapper.Sc currently supports the following Sitecore versions:
 
 | Sitecore Version | Nuget Package |
+| ----------- | -------------- |
 | 9.1 | Glass.Mapper.Sc.91 |
-| 9.0| Glass.Mapper.Sc.90 |
-| 8.2| Glass.Mapper.Sc.82 |
-| 8.1| Glass.Mapper.Sc.81 |
-| 8.0| Glass.Mapper.Sc.80 |
+| 9.0 | Glass.Mapper.Sc.90 |
+| 8.2 | Glass.Mapper.Sc.82 |
+| 8.1 | Glass.Mapper.Sc.81 |
+| 8.0 | Glass.Mapper.Sc.80 |
 
 If you are using **Packages.config** then the nuget package will install all the required files automatically.
 
