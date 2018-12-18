@@ -21,7 +21,7 @@ If you are using **PackageReferences** you will need to perform the following ma
 1. Create the file */App_config/Include/Glass/Glass.Mapper.Sc.config* with the following contents https://github.com/mikeedwards83/Glass.Mapper/blob/master/Source/Glass.Mapper.Sc/App_Config/Include/Glass/Glass.Mapper.Sc.config.
 2. Create the file */App_config/Include/Glass/Glass.Mapper.Sc.Start.config* with the following contents https://github.com/mikeedwards83/Glass.Mapper/blob/master/Source/Glass.Mapper.Sc/App_Config/Include/Glass/Glass.Mapper.Sc.Start.config.pp
 3. Create the file */App_Start/GlassMapperSc.cs* with the following contents 
-https://github.com/mikeedwards83/Glass.Mapper/blob/master/Source/Glass.Mapper.Sc/App_Start/GlassMapperScCustom.cs.pp
+https://github.com/mikeedwards83/Glass.Mapper/blob/master/Source/Glass.Mapper.Sc/App_Start/GlassMapperSc.cs.pp
 4. Create the file */App_Start/GlassMapperScCustom.cs* with the following contents https://github.com/mikeedwards83/Glass.Mapper/blob/master/Source/Glass.Mapper.Sc/App_Start/GlassMapperScCustom.cs.pp
 5. Updated the placeholders *$rootnamespace$* in the files you have just created.
 
