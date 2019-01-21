@@ -1,5 +1,3 @@
-# Compatibility 
-
 The chart below shows the compatibility of the different version of Glass.Mapper.Sc. 
 
 | Version | Sitecore Version | .NET Version | MVC Version |
