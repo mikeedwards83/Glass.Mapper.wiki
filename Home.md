@@ -14,7 +14,10 @@ The framework is a fully featured ORM with the following features:
 
 You can find out more about the project at the official website [http://glass.lu](http://glass.lu)
 
-If you are new to Glass.Mapper.Sc then take the **free** [Introduction Course](https://training.glass.lu/p/glass-mapper-sc-introduction) which will show you how to quickly get started with Glass.Mapper.Sc.
+If you are new to Glass.Mapper.Sc then we have two courses to get you up to speed.
+
+1. **[V5 Training Course](https://training.glass.lu/p/glass-mapper-sc-version-5-training-course)** - A paid for training course which will take you through all the key elements of the Glass.Mapper.Sc project. This course has 64 indepth lectures and by taking this course you help to support the Glass.Mapper.Sc project.
+2. [Introduction Course](https://training.glass.lu/p/glass-mapper-sc-introduction) - This is a **free** course which will show you how to quickly get started with Glass.Mapper.Sc.
 
 ## Contents
 
