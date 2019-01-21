@@ -22,4 +22,4 @@ If you are new to Glass.Mapper.Sc then take the **free** [Introduction Course](h
 
 ### Documentation
 
-* [Attributes]
+* [Attribute Mapping](AttributeMapping)
