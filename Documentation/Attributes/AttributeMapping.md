@@ -4,4 +4,4 @@ Attributes allow you to control how Glass.Mapper.Sc maps data to and from your m
 
 Attributes that can be applied to the type.
 
-* [SitecoreTypeAttribute]
+* [SitecoreTypeAttribute](SitecoreTypeAttribute)
