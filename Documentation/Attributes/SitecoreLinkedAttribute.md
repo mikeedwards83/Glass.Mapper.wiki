@@ -19,5 +19,5 @@ public class MyModel{
 | Name | Type | Description |
 | --- | --- | --- | 
 | Option | SitecoreLinkedOptions | The type of linked item to return.  _Required_ |
-| EnforceTemplate | SitecoreEnforceTemplate | Used to enforce template checks when mapping linked Sitecore items. The template ID is either determined by the template ID defined on the attribute or the template ID of the target model type. |
+| EnforceTemplate | [SitecoreEnforceTemplate](SitecoreEnforceTemplate) | Used to enforce template checks when mapping linked Sitecore items. The template ID is either determined by the template ID defined on the attribute or the template ID of the target model type. |
 | TemplateId | string | The ID of the template to use for Template enforcement. |

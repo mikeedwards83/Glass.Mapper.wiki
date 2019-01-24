@@ -26,3 +26,4 @@ If you are new to Glass.Mapper.Sc then we have two courses to get you up to spee
 ### Documentation
 
 * [Attribute Mapping](Attribute-Mapping)
+* [Field Types](Field-Types)

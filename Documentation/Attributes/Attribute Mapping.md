@@ -16,3 +16,5 @@ Attributes that can be applied to the type.
 * [SitecoreItemAttribute](SitecoreItemAttribute)
 * [SitecoreLinkedAttribute](SitecoreLinkedAttribute)
 * [SitecoreParentAttribute](SitecoreParentAttribute)
+* [SitecoreQueryAttribute](SitecoreQueryAttribute)
+* [SitecoreSelfAttribute](SitecoreSelfAttribute)
